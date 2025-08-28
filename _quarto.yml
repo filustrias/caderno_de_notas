@@ -1,5 +1,6 @@
 project:
   type: book
+  output-dir: docs
 
 book:
   title: ""
@@ -9,8 +10,10 @@ book:
     - index.qmd
     - intro.qmd
     - MBE.qmd
+    - testes_diagnosticos.qmd
     - finding_consultancies.qmd
     - research.qmd
+    - funding.qmd
     - articles.qmd
     - references.qmd
 
@@ -18,12 +21,9 @@ bibliography: references.bib
 
 format:
   html:
-    output-dir: docs
     theme:
       - cosmo
       - brand
-  pdf:
-    documentclass: scrreprt
+    number-sections: false
 
 editor: visual
-

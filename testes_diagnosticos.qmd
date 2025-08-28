@@ -1,0 +1,149 @@
+# Propriedades de Testes Diagnósticos
+
+# Risco Absoluto, Fator de Risco e Fator de Proteção
+
+Risco absoluto é a probabilidade de um evento ocorrer em um determinado grupo de pessoas sob risco de ocorrência deste evento. No universo da saúde eventos como ocorrência de doença, complicações, internação, contágio, óbito, amputação e morte são alguns exemplos de eventos. Em termos simples, é a taxa de ocorrência ou percentual de pessoas que sofrem o evento em certo período, entre a população em risco de sofrer o evento. Por exemplo: em uma escola, 10 alunos do primeiro ano do ensino médio reprovam ao final do ano. O total de alunos é de 200 alunos no primeiro ano. 10 alunos de 200 = 0,5% é o risco de reprovar de ano no primeiro ano. Ao mesmo tempo, de 150 alunos que concluem o ensino médio, 100 alunos conseguem uma vaga na faculdade. 100 alunos de 150 = 66% é o risco de aprovação no vestibular entre os alunos desta escola. Note que risco absoluto não se aplica necessariamente a um evento ruim ou algo indesejável, mas sim um evento específico de ocorrer entre uma população em risco de que este evento ocorra – repetir de ano ou passar no vestibular são eventos para os quais alunos desta escola estão “em risco de”. Eles fazem parte da população de risco para tanto “ser reprovado de ano” quanto para “passar no vestibular”.
+
+Mas será que ser reprovado no ensino médio ou ser aprovado no vestibular acontece aleatoriamente? Seria resultado de um sorteio aleatório? Ou será que existem características que fazem com que alguns alunos sejam mais propensos a reprovar – e características que fazem com que alunos sejam mais propensos a serem aprovados no vestibular? Quais seriam então estes fatores que fazem com que “o risco de reprovar” no ensino médio diminuam ou “o risco de ser aprovado no vestibular” aumentem? Para isto, vamos recuperar o conceito de fator de risco.
+
+**FATOR DE RISCO** é qualquer característica do indivíduo – ou exposição sobre o indivíduo – que aumenta a chance de ocorrência do evento sobre este indivíduo. Ter uma rotina diária e um plano de estudos preparatório para o vestibular seria um fator de risco para aprovação no vestibular. Por outro lado, viver em um ambiente de privação econômica (desemprego, baixa renda) e ser exposto a situações de violência familiar e social podem ser fatores de risco para reprovação na escola. Isso não significa que alunos organizados e com rotina consistente de estudo serão sempre aprovados, muito menos que viver na pobreza signifique que o aluno não chegará a concluir o ensino médio. FATOR DE RISCO é apenas fator de risco, e não um fator DETERMINÍSTICO. <https://educacaopublica.cecierj.edu.br/artigos/18/14/fatores-que-facilitam-e-dificultam-a-aprendizagem>
+
+Usualmente chamamos de FATOR DE PROTEÇÃO algum fator de risco que proteja o indivíduo da ocorrência de um evento indesejado ou que o favoreça para ocorrência de um evento de sucesso; e mantemos o uso de FATOR DE RISCO para situações de dano ou prejuízo. Fumar tabaco é um FATOR DE RISCO para doença pulmonar obstrutiva crônica. Dirigir sem usar sinto de segurança é um FATOR DE RISCO para morte ou lesão grave em caso de colisão.
+
+No Ciclo 2 deste módulo falamos sobre **RISCO RELATIVO**: razão entre dois riscos absolutos, um entre expostos ao fator de interesse (risco ou proteção) e outro entre os não expostos. Como se trata de uma RAZÃO (multiplicação), o valor de igualdade será 1. Ou seja, se a razão entre o risco entre expostos e o risco entre não-expostos for igual a 1, isto significa que o fator de interesse não influi em nada na ocorrência do evento. Contudo, se a razão for menor do que 1, será um FATOR DE PROTEÇÃO. Se a razão for mais do que 1, será um FATOR DE RISCO.
+
+# Propriedades de Testes Diagnósticos
+
+**T**estes diagnósticos podem ser exames de laboratório, de imagem, **achados clínicos** do exame físico ou até mesmo informações dadas pelo paciente durante a entrevista. Todos os testes diagnósticos possuem medidas de desempenho chamadas **propriedades diagnósticas**. As principais propriedades são **sensibilidade, especificidade, valor preditivo positivo, valor preditivo negativo** e as **razões de verossimilhança** positiva e negativa. Em termos simples, essas propriedades quantificam **o quão bem um teste consegue distinguir doentes de não doentes**.
+
+Elas respondem a perguntas como: “entre os doentes, quantos deles o teste consegue realmente detectar?” (**Sensibilidade**) ou “entre os não-doentes, para quantos deles o teste será negativo?” (**Especificidade**). Os **Valores Preditivos** indicam o grau de confiança que podemos ter no resultado encontrado em um paciente que vive em um determinado cenário. E as **Razões de Verossimilhança** indicam quanto um resultado modifica a probabilidade de doença.
+
+## Sensibilidade e Especificidade
+
+**Sensibilidade** é a capacidade do teste identificar corretamente aqueles que **têm** a doença – isto é, dos doentes, qual proporção testa positivo. Um teste altamente sensível pega quase todos os doentes e terá poucos falsos negativos. **Especificidade** é a capacidade de identificar corretamente quem **não tem** a doença – ou seja, dos saudáveis, qual proporção testa negativo. Um teste **altamente específico** praticamente só resulta positivo se a pessoa realmente tiver a doença e terá poucos “falsos positivos”. Um teste altamente sensível não deixará que quase nenhum paciente que possui a doença passar desapercebido – na quase totalidade das vezes o resultado será positivo.
+
+Esses dois parâmetros permitem avaliar o **equilíbrio** do teste. Um teste perfeito teria 100% de sensibilidade *e* 100% de especificidade – pega todos os doentes e nunca acusa positivo nos saudáveis – mas na realidade isso é muito raro. Em geral, há ganhos e perdas para cada teste: se você quer **muita sensibilidade** (não perder nenhum caso), talvez tenha que tolerar alguns falsos alarmes (menor especificidade). Ao contrário, se precisar de alta especificidade (nenhum falso alarme), talvez o teste só pegue os casos mais óbvios e perca muitos doentes com sintomas brandos (menor sensibilidade). 
+
+**Entender esse equilíbrio ajuda a escolher o teste certo para cada situação**. Por exemplo, para rastrear uma doença grave na população geral (ex.: triagem neonatal ou teste de HIV em doação de sangue), devemos priorizar a sensibilidade do teste, pois não queremos perder nenhum caso verdadeiramente positivo, mesmo que isto nos custe ter alguns falsos positivos e, posteriormente realizar com estes outros testes mais específicos para confirmar ou descartar a doença. Já para confirmar um diagnóstico suspeito, preferimos teste específico – um resultado positivo praticamente garante que o paciente tem a doença.
+
+Para doação de sangue, muitos testes de triagem são realizados com o sangue coletado. Todos são testes muito sensíveis. Caso o resultado de algum deles venha positivo, o doador é convocado a realizar um segundo teste confirmatório, este mais específico do que o primeiro. Mas por que não fazem logo um teste específico? Provavelmente porque este teste mais específico perde em sensibilidade para o primeiro.
+
+Veja o exemplo abaixo. Imagine um cenário com 1000 pacientes sendo testados. Sabemos que a prevalência da doença em questão é de 10%. De cada 1000 pacientes, 100 tem a doença testada e 900 não a tem. Para facilitar nosso aprendizado, imagine que nós já sabemos quem são os pacientes que tem ou não tem a doença – imagine que temos um teste perfeito, padrão-ouro, que nos informa quem são os 100 doentes e quem são os 900 hígidos.
+
+Vamos agora aplicar um teste diagnóstico novo, mais barato e simples de ser realizado do que o nosso padrão-ouro. Queremos que este teste seja utilizado como teste inicial de triagem para esta doença e que seja utilizado na população geral, em larga escala. Para isto, fizemos uma avaliação deste novo teste nesta população de pacientes previamente diagnosticados (100 com a doença e 900 sem a doença).
+
+Todos os 1000 pacientes fizeram o novo teste. Dentre aqueles que tinham a doença, 87 apresentaram resultado positivo e 13 negativo. Ou seja, apenas 87% dos pacientes doentes deram positivo com o nosso teste – a sensibilidade do nosso teste é de 87%. Por outro lado, dos 900 pacientes sem a doença, 865 apresentaram resultado negativo, como esperado. Porém, 35 deram resultado positivo (falso-positivo). Isto significa que o teste pode resultar positivo em situações diferentes do esperado. O teste pode resultar inespecífico em 4% dos casos. A especificidade do teste é de 96%.
+
+Concluímos aqui que nosso teste é mais específico do que sensível. Para substituir nosso teste padrão-ouro, esperávamos que nosso teste fosse mais sensível. Infelizmente ele não foi capaz de detectar 13% dos pacientes doentes, o que não é um bom sinal para um teste de triagem.
+
+|                |                     |                     |       |
+|----------------|---------------------|---------------------|-------|
+|                | Pessoa com a doença | Pessoa sem a doença | Total |
+| Teste positivo | 87                  | 35                  | 122   |
+| Teste negativo | 13                  | 865                 | 878   |
+| Total          | 100                 | 900                 | 1000  |
+
+## Valor Preditivo Positivo (VPP) e Valor Preditivo Negativo (VPN)
+
+Os **valores preditivos** dão a perspectiva do resultado encontrado com o teste para a probabilidade de que o resultado esteja correto para a condição. Ou seja, respondem: **“Dado o resultado do teste, qual a probabilidade de ele ser verdadeiro?”**.
+
+Desta forma, o **valor preditivo positivo (VPP)** é a probabilidade de realmente ter a doença quando o teste resultou positivo, enquanto o **valor preditivo negativo (VPN)** é a probabilidade de não ter a doença quando o teste veio negativo.
+
+Em outras palavras, entre todos os resultados positivos, qual porcentagem é de verdadeiros positivos (pacientes de fato doentes) – ou para o VPN, entre todos os negativos, quantos são verdadeiros negativos (pessoas saudáveis mesmo).
+
+Simplificando, podemos dizer que o VPP nos mostra a confiança no resultado positivo e que o VPN nos mostra a confiança no resultado negativo.
+
+Por que esta medida é importante?
+
+Os valores preditivos são úteis na prática clínica porque **é exatamente assim que nós e pacientes pensamos na maioria das vezes. Quantas vezes você já ouviu um paciente falar:** “Doutor, meu exame deu positivo… e agora? Será que tenho mesmo essa doença?”.
+
+Diferente de sensibilidade/especificidade, **os valores preditivos não são fixos do teste – eles variam conforme a prevalência da doença na população testada**. Isso é *crítico*: um mesmo teste pode ter VPP alto num contexto e baixo noutro. Se a doença é rara (pouco prevalente), mesmo um teste com ótima especificidade pode acabar tendo mais falsos positivos do que verdadeiros positivos – ou seja, VPP baixo. Já se a doença é muito comum no seu cenário, um resultado positivo tem grande chance de ser verdadeiro (VPP será alto), mas um resultado negativo pode não ser tão tranquilizador (o VPN será baixo pela alta prevalência).
+
+**Em resumo:** 
+
+|  |  |  |
+|----|----|----|
+|  | VPP | VPN |
+| Prevalência alta | Sobe (maior confiança no resultado positivo) | Diminui (resultado negativo fica menos provável de ser verdadeiro negativo) |
+| Prevalência baixa | Cai (muitos positivos serão falsos) | Aumenta (resultado negativo fica muito mais confiável) |
+
+Esta prevalência que estamos falando aqui será importante para entendermos melhor as razões de verossimilhança.
+
+No nosso exemplo acima, tínhamos a prevalência da doença hipotética? Sim! Tínhamos uma prevalência de 10%, mas este valor era artificial. Criamos esta situação selecionando pacientes com e sem a doença. No cenário real, isto muda.
+
+De qualquer forma, como fazer para calcular os valores preditivos?
+
+|                |                     |                     |       |
+|----------------|---------------------|---------------------|-------|
+|                | Pessoa com a doença | Pessoa sem a doença | Total |
+| Teste positivo | 87                  | 35                  | 122   |
+| Teste negativo | 13                  | 865                 | 878   |
+| Total          | 100                 | 900                 | 1000  |
+
+Se o valor preditivo positivo é a proporção de verdadeiros positivos sobre todos os positivos, teremos então 87de 122, o que resulta em 71,3%. O valor preditivo negativo será a proporção de verdadeiros negativos entre todos com resultado negativo (865 de 878), o que resulta em 98,5%. Em outras palavras, neste cenário de 10% de prevalência da doença, o resultado negativo é muito provavelmente um verdadeiro negativo. Se o resultado for positivo, não podemos dizer o mesmo.
+
+## Razão de Verossimilhança Positiva e Negativa
+
+As **razões de verossimilhança (RV)** são medidas que combinam sensibilidade e especificidade em um único número, indicando **quanto aquele resultado do teste muda as chances do paciente ter (ou não ter) a doença**. Especificamente, a **razão de verossimilhança positiva (RV+)** nos diz *quantas vezes mais provável* será o diagnóstico para o paciente dado que o teste resultou positivo.  A **razão de verossimilhança negativa (RV-)** nos diz o oposto, ou seja, *quantas vezes menos provável* será o diagnóstico em um paciente dado que o resultado do teste foi negativo.
+
+O valor de igualdade da razão de verossimilhança sempre será 1. Quanto maior for o valor da RV+ (quanto mais acima de 1) maior será a probabilidade de o paciente ter a doença com o resultado positivo do teste – quanto maior, mais aumenta a chance da doença. Quanto menor for o valor da RV- (quanto mais abaixo de 1) menor será a probabilidade de o paciente ter a doença, caso o teste resulte negativo – quanto menor, mais reduz a chance da doença.
+
+Falando em fórmulas, estas são um pouco mais complicadas do que as anteriores. Não se preocupe em decorá-las, mas sim em entender o que significam.
+
+Relembrando a tabela anterior comparando nosso novo teste com o padrão-ouro temos o seguinte:
+
+|                |                     |                     |         |
+|----------------|---------------------|---------------------|---------|
+|                | Pessoa com a doença | Pessoa sem a doença | Total   |
+| Teste positivo | A                   | B                   | A+B     |
+| Teste negativo | C                   | D                   | C+D     |
+| Total          | A+C                 | B+D                 | A+B+C+D |
+
+As fórmulas para as razões de verossimilhança são as seguintes.
+
++-----------------------------------------+----------------------------------+
+| Razão de verossimilhança Positiva (RV+) | 1−Especificidade/Sensibilidade   |
+|                                         |                                  |
+|                                         | ou                               |
+|                                         |                                  |
+|                                         | B/(B+D) /A/(A+C)​                 |
++-----------------------------------------+----------------------------------+
+| Razão de verossimilhança Negativa (RV-) | Especificidade/(1−Sensibilidade) |
+|                                         |                                  |
+|                                         | ou                               |
+|                                         |                                  |
+|                                         | D/(B+D) /C/(A+C)​                 |
++-----------------------------------------+----------------------------------+
+
+Desta forma, temos que:
+
+|                                   |      |
+|-----------------------------------|------|
+| Razão de verossimilhança positiva | 22.4 |
+| Razão de verossimilhança negativa | 0.13 |
+
+Usando as informações da tabela acima, temos o seguinte sumário com explicações e fórmulas:
+
++---------------------------------------+-------------------------------------------------------------------------+----------------------------------+------------------------+
+| **Propriedade**                       | **Explicação**                                                          | **Fórmula**                      | **Valores do exemplo** |
++---------------------------------------+-------------------------------------------------------------------------+----------------------------------+------------------------+
+| **Sensibilidade**                     | positivos entre os doentes                                              | A / A+C                          | 0.87                   |
++---------------------------------------+-------------------------------------------------------------------------+----------------------------------+------------------------+
+| **Especificidade**                    | negativos entre os não-doentes                                          | D / B+D                          | 0.96                   |
++---------------------------------------+-------------------------------------------------------------------------+----------------------------------+------------------------+
+| **Valor Preditivo Positivo**          | doentes entre os positivos                                              | A / A+B                          | 0.71                   |
++---------------------------------------+-------------------------------------------------------------------------+----------------------------------+------------------------+
+| **Valor Preditivo Negativo**          | não-doentes entre os negativos                                          | D / C+D                          | 0.98                   |
++---------------------------------------+-------------------------------------------------------------------------+----------------------------------+------------------------+
+| **Razão de verossimilhança Positiva** | Quanto aumenta a probabilidade do diagnóstico, com o resultado positivo | 1−Especificidade/Sensibilidade   | 22.4                   |
+|                                       |                                                                         |                                  |                        |
+|                                       |                                                                         | ou                               |                        |
+|                                       |                                                                         |                                  |                        |
+|                                       |                                                                         | B/(B+D) /A/(A+C)​                 |                        |
++---------------------------------------+-------------------------------------------------------------------------+----------------------------------+------------------------+
+| **Razão de verossimilhança Negativa** | Quanto diminui a probabilidade do diagnóstico, com o resultado negativo | Especificidade/(1−Sensibilidade) | 0.13                   |
+|                                       |                                                                         |                                  |                        |
+|                                       |                                                                         | ou                               |                        |
+|                                       |                                                                         |                                  |                        |
+|                                       |                                                                         | D/(B+D) /C/(A+C)​                 |                        |
++---------------------------------------+-------------------------------------------------------------------------+----------------------------------+------------------------+

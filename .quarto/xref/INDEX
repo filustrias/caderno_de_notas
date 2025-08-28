@@ -22,5 +22,11 @@
   },
   "articles.qmd": {
     "articles.html": "223040ad"
+  },
+  "funding.qmd": {
+    "funding.html": "a442a26f"
+  },
+  "testes_diagnosticos.qmd": {
+    "testes_diagnosticos.html": "bb9e2680"
   }
 }

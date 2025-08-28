@@ -1,4 +1,14 @@
-# Meu caderno de notas {.unnumbered}
+# My Notebook (Meu caderno de notas) {.unnumbered}
+
+
+This is my notebook. If you happen to find this page, I am a Primary Health Care (PHC) researcher and a public health consultant from Brazil.
+
+Here you will find a series of pages I use every day to organize my work and avoid having tons of webpages open simultaneously in my browser.
+
+You can find my personal webpage and my [ORCID](https://orcid.org/my-orcid?orcid=0000-0002-3012-5619){target="_blank" rel="noopener"} account, my [LinkedIn](https://www.linkedin.com/in/adelson-guaraci-jantsch-263639266/
+){target="_blank" rel="noopener"} profile.
+
+If you want to contact me, you can send me a message on LinkedIn or email me at [adelson.guaracii@gmail.com](adelson.guaracii@gmail.com){target="_blank" rel="noopener"}
 
 <br></br>
 
@@ -8,4 +18,3 @@
 
 <br></br>
 
-To learn more about Quarto books visit <https://quarto.org/docs/books>.
